@@ -259,31 +259,32 @@ export default function App() {
             }}
           />
 
-          {/* ONLY TAP BUTTON */}
-          <button
-            type="button"
-            onClick={enterInvitation}
-            style={{
-              position: 'relative',
-              zIndex: 2,
-              padding: '18px 38px',
-              minWidth: '230px',
-              background: 'rgba(255,248,235,0.28)',
-              backdropFilter: 'blur(10px)',
-              WebkitBackdropFilter: 'blur(10px)',
-              border: '1px solid rgba(255,240,210,0.85)',
-              borderRadius: '8px',
-              color: '#fffaf0',
-              fontFamily: "'Playfair Display', serif",
-              fontSize: '14px',
-              fontWeight: 600,
-              letterSpacing: '2px',
-              cursor: 'pointer',
-              boxShadow: '0 5px 25px rgba(0,0,0,0.18)',
-            }}
-          >
-            ♫ &nbsp; TAP &nbsp; ♡
-          </button>
+    
+<button
+  type="button"
+  onClick={enterInvitation}
+  style={{
+    position: 'relative',
+    zIndex: 2,
+    padding: '9px 22px',
+    minWidth: 'auto',
+    background: 'rgba(255,248,235,0.35)',
+    backdropFilter: 'blur(7px)',
+    WebkitBackdropFilter: 'blur(7px)',
+    border: '1px solid rgba(255,240,210,0.8)',
+    borderRadius: '30px',
+    color: '#fffaf0',
+    fontFamily: "'Playfair Display', serif",
+    fontSize: '12px',
+    fontWeight: 600,
+    letterSpacing: '3px',
+    cursor: 'pointer',
+    boxShadow: '0 2px 10px rgba(0,0,0,0.12)',
+  }}
+>
+  TAP
+</button>
+
 
         </div>
       )}
