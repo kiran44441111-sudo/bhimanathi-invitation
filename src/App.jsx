@@ -282,7 +282,7 @@ export default function App() {
               boxShadow: '0 5px 25px rgba(0,0,0,0.18)',
             }}
           >
-            ♫ &nbsp; TAP TO OPEN &nbsp; ♡
+            ♫ &nbsp; TAP &nbsp; ♡
           </button>
 
         </div>
