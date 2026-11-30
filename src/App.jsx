@@ -103,7 +103,7 @@ function ScratchPhoto() {
     >
       <img
         src="/images/couple.JPG"
-        alt="Kiran Sree and Srikanth"
+        alt="Kiran Sree with Srikanth"
         draggable="false"
         style={{
           width: '100%',
@@ -469,8 +469,8 @@ export default function App() {
              KIRAN SREE
           </h2>
 
-          <p className="and-label">
-            And &nbsp;
+          <p className="with-label">
+            With &nbsp;
           </p>
 
           <h2 className="groom-name">
