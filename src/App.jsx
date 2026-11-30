@@ -2,7 +2,10 @@
 import { useEffect, useRef, useState } from 'react'
 import './App.css'
 
-// SCRATCH TO REVEAL COUPLE PHOTO
+// ======================================
+// PAGE 2 - SCRATCH TO REVEAL COUPLE PHOTO
+// ======================================
+
 function ScratchPhoto() {
   const canvasRef = useRef(null)
   const drawingRef = useRef(false)
@@ -132,6 +135,10 @@ function ScratchPhoto() {
   )
 }
 
+// ======================================
+// MAIN INVITATION
+// ======================================
+
 export default function App() {
   const audioRef = useRef(null)
 
@@ -142,7 +149,7 @@ export default function App() {
   const mapsUrl =
     'https://www.google.com/maps/search/?api=1&query=Subham+AC+Banquet+Hall+Magadha+Towers+Zamistanpur+Ramnagar+Hyderabad'
 
-  // MUSIC STARTS WHEN GUEST TAPS THE ENTRANCE BUTTON
+  // START MUSIC WHEN GUEST TAPS
   function enterInvitation() {
     const audio = audioRef.current
 
@@ -204,7 +211,11 @@ export default function App() {
         onPause={() => setMusicPlaying(false)}
       />
 
-      {/* ENTRANCE SCREEN - FAMILY PHOTO */}
+      {/* =================================
+          ENTRANCE SCREEN - FAMILY PHOTO
+          FULL PHOTO + BLURRED BACKGROUND
+      ================================= */}
+
       {!started && (
         <div
           style={{
@@ -214,17 +225,50 @@ export default function App() {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            background:
-              "linear-gradient(rgba(30,15,20,0.28), rgba(30,15,20,0.38)), url('/images/family.JPG') center/cover no-repeat",
+            overflow: 'hidden',
+            backgroundColor: '#241916',
           }}
         >
+
+          {/* BLURRED BACKGROUND PHOTO */}
+          <div
+            style={{
+              position: 'absolute',
+              inset: '-20px',
+              backgroundImage: "url('/images/family.JPG')",
+              backgroundPosition: 'center',
+              backgroundSize: 'cover',
+              backgroundRepeat: 'no-repeat',
+              filter: 'blur(12px) brightness(0.55)',
+              transform: 'scale(1.05)',
+            }}
+          />
+
+          {/* COMPLETE FAMILY PHOTO - NO CROPPING */}
+          <img
+            src="/images/family.JPG"
+            alt="Bhimanathi family"
+            style={{
+              position: 'absolute',
+              inset: 0,
+              width: '100%',
+              height: '100%',
+              objectFit: 'contain',
+              objectPosition: 'center',
+              display: 'block',
+            }}
+          />
+
+          {/* ONLY TAP BUTTON */}
           <button
             type="button"
             onClick={enterInvitation}
             style={{
+              position: 'relative',
+              zIndex: 2,
               padding: '18px 38px',
               minWidth: '230px',
-              background: 'rgba(255,248,235,0.25)',
+              background: 'rgba(255,248,235,0.28)',
               backdropFilter: 'blur(10px)',
               WebkitBackdropFilter: 'blur(10px)',
               border: '1px solid rgba(255,240,210,0.85)',
@@ -240,6 +284,7 @@ export default function App() {
           >
             ♫ &nbsp; TAP TO OPEN &nbsp; ♡
           </button>
+
         </div>
       )}
 
@@ -300,55 +345,62 @@ export default function App() {
         </div>
       )}
 
-      {/* PAGE 1 - MOM AND DAD / SHASHTIPOORTI */}
-      <section className="page shashtipoorti-page">
+      {/* =================================
+          PAGE 1 - MOM AND DAD
+          SHASTIPURTI CELEBRATION
+      ================================= */}
+
+      <section className="page shastipurti-page">
         <div className="invitation-card">
 
-          
+          <p className="eyebrow">
+            WITH THE BLESSINGS OF THE ALMIGHTY
+          </p>
 
-  
-<h1
-  className="script-heading"
-  style={{
-    fontSize: 'clamp(25px, 4vw, 36px)',
-    lineHeight: 1.3,
-    marginBottom: '18px',
-  }}
->
-  A Celebration of a Beautiful Journey
-</h1>
+          {/* SMALLER SCRIPT HEADING */}
+          <h1
+            className="script-heading"
+            style={{
+              fontSize: 'clamp(25px, 4vw, 36px)',
+              lineHeight: 1.3,
+              marginBottom: '18px',
+            }}
+          >
+            A Celebration of a Beautiful Journey
+          </h1>
 
-<div className="gold-line" />
+          <div className="gold-line" />
 
-<div
-  className="shashtipoorti-title-wrapper"
-  style={{
-    margin: '25px auto',
-    padding: '18px 12px',
-    background: 'linear-gradient(135deg, #fff5df, #f1dfbd, #fff8e9)',
-    border: '2px solid #b58a43',
-    outline: '1px solid #d9bd83',
-    outlineOffset: '4px',
-    borderRadius: '5px',
-    boxShadow: '0 5px 18px rgba(120,75,25,0.15)',
-  }}
->
-  <h2
-    className="shashtipoorti-title"
-    style={{
-      fontSize: 'clamp(25px, 5vw, 38px)',
-      color: '#71343b',
-      fontWeight: 700,
-      letterSpacing: '2px',
-      lineHeight: 1.3,
-      textAlign: 'center',
-      margin: 0,
-    }}
-  >
-    SHASHTIPOORTI CELEBRATION
-  </h2>
-</div>
-
+          {/* HIGHLIGHTED MAIN HEADING */}
+          <div
+            className="shastipurti-title-wrapper"
+            style={{
+              margin: '25px auto',
+              padding: '18px 12px',
+              background:
+                'linear-gradient(135deg, #fff5df, #f1dfbd, #fff8e9)',
+              border: '2px solid #b58a43',
+              outline: '1px solid #d9bd83',
+              outlineOffset: '4px',
+              borderRadius: '5px',
+              boxShadow: '0 5px 18px rgba(120,75,25,0.15)',
+            }}
+          >
+            <h2
+              className="shastipurti-title"
+              style={{
+                fontSize: 'clamp(25px, 5vw, 38px)',
+                color: '#71343b',
+                fontWeight: 700,
+                letterSpacing: '2px',
+                lineHeight: 1.3,
+                textAlign: 'center',
+                margin: 0,
+              }}
+            >
+              SHASTIPURTI CELEBRATION
+            </h2>
+          </div>
 
           {/* LARGE MOM AND DAD PHOTO */}
           <div
@@ -381,7 +433,7 @@ export default function App() {
           <p className="invitation-message">
             With immense happiness and gratitude, we cordially
             invite you and your family to join us in celebrating
-            the auspicious occasion of our Shashtipoorti.
+            the auspicious occasion of our Shastipurti.
           </p>
 
           <p className="invitation-message">
@@ -392,11 +444,16 @@ export default function App() {
         </div>
       </section>
 
-      {/* PAGE 2 - WEDDING RECEPTION */}
+      {/* =================================
+          PAGE 2 - WEDDING RECEPTION
+      ================================= */}
+
       <section className="page reception-page">
         <div className="invitation-card reception-card">
 
-          
+          <p className="eyebrow">
+            WITH THE BLESSINGS OF THE ALMIGHTY
+          </p>
 
           <h1 className="script-heading">
             Wedding Reception
@@ -412,21 +469,21 @@ export default function App() {
           <div className="gold-line" />
 
           <h2 className="bride-name">
-           KIRAN SREE
+            CHI. SOW. KIRAN SREE
           </h2>
 
-          <p className="and">
-            And
+          <p className="weds">
+            Weds
           </p>
 
           <h2 className="groom-name">
-           SRIKANTH
+            CHI. SRIKANTH
           </h2>
 
           <div className="gold-line" />
 
           <h2 className="event-section-title">
-            SHASHTIPOORTI & RECEPTION DATE & TIME
+            SHASTIPURTI & RECEPTION DATE & TIME
           </h2>
 
           <h3 className="event-date">
@@ -464,7 +521,7 @@ export default function App() {
 
           <div className="gold-line" />
 
-          {/* COUPLE PHOTO - SCRATCH TO REVEAL */}
+          {/* SCRATCH TO REVEAL COUPLE PHOTO */}
           <ScratchPhoto />
 
           <h2 className="main-heading">
