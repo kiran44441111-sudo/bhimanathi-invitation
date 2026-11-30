@@ -347,15 +347,13 @@ export default function App() {
 
       {/* =================================
           PAGE 1 - MOM AND DAD
-          SHASTIPURTI CELEBRATION
+          SHASHTIPOORTI CELEBRATION
       ================================= */}
 
-      <section className="page shastipurti-page">
+      <section className="page shashtipoorti-page">
         <div className="invitation-card">
 
-          <p className="eyebrow">
-            WITH THE BLESSINGS OF THE ALMIGHTY
-          </p>
+         
 
           {/* SMALLER SCRIPT HEADING */}
           <h1
@@ -373,7 +371,7 @@ export default function App() {
 
           {/* HIGHLIGHTED MAIN HEADING */}
           <div
-            className="shastipurti-title-wrapper"
+            className="shashtipoorti-title-wrapper"
             style={{
               margin: '25px auto',
               padding: '18px 12px',
@@ -387,7 +385,7 @@ export default function App() {
             }}
           >
             <h2
-              className="shastipurti-title"
+              className="shashtipoorti-title"
               style={{
                 fontSize: 'clamp(25px, 5vw, 38px)',
                 color: '#71343b',
@@ -398,7 +396,7 @@ export default function App() {
                 margin: 0,
               }}
             >
-              SHASTIPURTI CELEBRATION
+              SHASHTIPOORTI CELEBRATION
             </h2>
           </div>
 
@@ -433,7 +431,7 @@ export default function App() {
           <p className="invitation-message">
             With immense happiness and gratitude, we cordially
             invite you and your family to join us in celebrating
-            the auspicious occasion of our Shastipurti.
+            the auspicious occasion of our Shashtipoorti.
           </p>
 
           <p className="invitation-message">
@@ -451,9 +449,7 @@ export default function App() {
       <section className="page reception-page">
         <div className="invitation-card reception-card">
 
-          <p className="eyebrow">
-            WITH THE BLESSINGS OF THE ALMIGHTY
-          </p>
+         
 
           <h1 className="script-heading">
             Wedding Reception
@@ -469,21 +465,21 @@ export default function App() {
           <div className="gold-line" />
 
           <h2 className="bride-name">
-            CHI. SOW. KIRAN SREE
+             KIRAN SREE
           </h2>
 
-          <p className="weds">
-            Weds
+          <p className="and-label">
+            And &nbsp;
           </p>
 
           <h2 className="groom-name">
-            CHI. SRIKANTH
+             SRIKANTH
           </h2>
 
           <div className="gold-line" />
 
           <h2 className="event-section-title">
-            SHASTIPURTI & RECEPTION DATE & TIME
+            SHASHTIPOORTI & RECEPTION DATE & TIME
           </h2>
 
           <h3 className="event-date">
